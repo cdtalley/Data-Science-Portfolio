@@ -9,6 +9,8 @@ Usage:
 from __future__ import annotations
 
 import json
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
 
@@ -31,7 +33,15 @@ from api.schemas import (
 
 ARTIFACTS_DIR = Path(__file__).resolve().parent.parent / "artifacts"
 
+@asynccontextmanager
+async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
+    """Load the trained pipeline once at startup (replaces deprecated @app.on_event)."""
+    _load_model()
+    yield
+
+
 app = FastAPI(
+    lifespan=lifespan,
     title="Churn Prediction API",
     description=(
         "Production-style model serving for Telecom Customer Churn. "
@@ -59,11 +69,6 @@ def _load_model() -> None:
     _metadata = json.loads(meta_path.read_text()) if meta_path.exists() else {}
     _feature_names = _metadata.get("feature_names", [])
     _threshold = _metadata.get("optimal_threshold", 0.5)
-
-
-@app.on_event("startup")
-async def startup() -> None:
-    _load_model()
 
 
 def _customer_to_dataframe(customer: CustomerFeatures) -> pd.DataFrame:

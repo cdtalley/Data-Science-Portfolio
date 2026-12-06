@@ -51,3 +51,20 @@ artifacts/
 # OS
 .DS_Store
 Thumbs.db
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+# Python
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+# Local data dumps
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
