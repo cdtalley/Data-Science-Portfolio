@@ -9,7 +9,7 @@ description = "Data science & ML portfolio: classification, clustering, time ser
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Chandler Drake Talley" }]
+authors = [{ name = "Drake Talley" }]
 keywords = ["data-science", "machine-learning", "portfolio", "jupyter", "kaggle"]
 classifiers = [
     "Development Status :: 4 - Beta",
