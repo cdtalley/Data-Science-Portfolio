@@ -21,7 +21,7 @@ set_seed(42)
 # Page config
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Chandler Talley — DS Portfolio",
+    page_title="Drake Talley — DS Portfolio",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -31,7 +31,7 @@ st.set_page_config(
 # Sidebar
 # ---------------------------------------------------------------------------
 st.sidebar.title("📊 Portfolio")
-st.sidebar.markdown("**Chandler Drake Talley**")
+st.sidebar.markdown("**Drake Talley**")
 st.sidebar.markdown("[GitHub](https://github.com/cdtalley/Data-Science-Portfolio) · [View notebooks (nbviewer)](https://nbviewer.jupyter.org/github/cdtalley/Data-Science-Portfolio/tree/main/)")
 st.sidebar.divider()
 
@@ -185,7 +185,7 @@ def show_live_prediction(pipe, feature_names, X_sample, labels):
 def page_overview():
     st.title("📊 Data Science Portfolio")
     st.markdown("""
-    **Chandler Drake Talley** — Senior Data Scientist
+    **Drake Talley** — Senior Data Scientist
 
     Interactive showcase of classification, clustering, time-series, and RAG/LLM projects.
     Select a project from the sidebar to explore **interactive EDA**, **model comparisons**,
