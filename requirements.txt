@@ -13,7 +13,7 @@ scipy>=1.10.0
 imbalanced-learn>=0.10.0
 jupyter>=1.0.0
 notebook>=7.0.0
-tensorflow>=2.12.0
+tensorflow>=2.22.0
 
 # Kaggle API (for setup_data.py and notebook data loading)
 kaggle>=1.5.0
