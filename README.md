@@ -11,7 +11,7 @@ This repo is the evidence: pipelines that avoid leakage, stratified evaluation, 
 |---|---|
 | **This repo** | [GitHub](https://github.com/cdtalley/Data-Science-Portfolio) — code, notebooks, and setup |
 | **View notebooks in browser** | [nbviewer](https://nbviewer.jupyter.org/github/cdtalley/Data-Science-Portfolio/tree/main/) — no install required |
-| **LinkedIn** (https://www.linkedin.com/in/drake-talley/) | *[Add your LinkedIn profile URL]* |
+| **LinkedIn** | [linkedin.com/in/drake-talley](https://www.linkedin.com/in/drake-talley/) |
 
 ---
 
