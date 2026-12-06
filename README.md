@@ -1,4 +1,4 @@
-# Chandler Drake Talley — Data Science Portfolio
+# Drake Talley — Data Science Portfolio
 
 **Senior data scientist who ships production ML and turns results into business impact.**  
 This repo is the evidence: pipelines that avoid leakage, stratified evaluation, SHAP interpretability, and stakeholder-ready recommendations across credit risk, churn, clinical triage, time series, and quant finance. **Everything lives here—no external portfolio site.**
@@ -17,7 +17,7 @@ This repo is the evidence: pipelines that avoid leakage, stratified evaluation, 
 
 ## Why this portfolio stands out
 
-Every notebook follows the workflow a senior data scientist uses in production. These were built end-to-end by hand starting in 2020—before LLMs and GenAI—and many were developed alongside a senior data scientist with 30+ years of experience, with his review and approval. They have been refined since with pipelines, SHAP, and current best practices. Recruiters and hiring managers can run the code, see the same metrics, and judge rigor—not just slides.
+Every notebook follows the workflow I use in production. They were built end-to-end by hand starting in 2020, before LLMs and GenAI, and reviewed by a senior data scientist with 30+ years of experience. I have since refined them with sklearn Pipelines and SHAP. Run the code, reproduce the metrics, and judge the rigor directly.
 
 | Practice | Implementation |
 |---|---|
@@ -55,7 +55,7 @@ Every notebook follows the workflow a senior data scientist uses in production. 
 2. Run `streamlit run app.py` — interactive EDA, model comparison, SHAP, and live predictions.  
 3. Skim [docs/BEST_PRACTICES.md](docs/BEST_PRACTICES.md) — explains reproducibility, pipelines, and interpretability choices.
 
-**Skills demonstrated (mapping to typical job descriptions):**
+**Skills on display:**
 
 - **ML engineering:** `sklearn.Pipeline`, `ColumnTransformer`, stratified CV, hyperparameter tuning (GridSearchCV / RandomizedSearchCV).  
 - **Model deployment:** FastAPI serving endpoint with `/predict`, `/predict/batch`, `/explain` (SHAP), Dockerfile, and docker-compose.  
@@ -70,7 +70,7 @@ Every notebook follows the workflow a senior data scientist uses in production. 
 
 ## Model Serving API (FastAPI)
 
-The Telecom Churn model is deployed as a production-style REST API with cost-sensitive predictions and SHAP explanations.
+The Telecom Churn model is served as a REST API (FastAPI) with cost-sensitive predictions and SHAP explanations.
 
 ```bash
 # Train the model (saves artifacts to artifacts/)
@@ -159,7 +159,7 @@ Features per project:
 ### Corporate Bankruptcy Prediction
 **Business problem:** Predict which companies are at risk of bankruptcy using 96 financial indicators (Taiwan Economic Journal, 1999–2009). Enables creditors to mitigate exposure before default.
 
-**Senior analysis includes:** Pipeline (StandardScaler → SelectKBest → XGBoost), stratified 5-fold CV, precision-recall threshold tuning for cost-asymmetric decisions, SHAP feature importance, and recommendations for the credit risk team.
+**Analysis:** Pipeline (StandardScaler → SelectKBest → XGBoost), stratified 5-fold CV, precision-recall threshold tuning for cost-asymmetric decisions, SHAP feature importance, and recommendations for the credit risk team.
 
 Tech: XGBoost, Random Forest, Gradient Boosting, Logistic Regression, SMOTE, SelectKBest, PCA, SHAP
 
@@ -170,7 +170,7 @@ Tech: XGBoost, Random Forest, Gradient Boosting, Logistic Regression, SMOTE, Sel
 ### Telecom Customer Churn (IBM Watson Analytics)
 **Business problem:** Predict which customers will churn so the retention team can intervene proactively. Retaining a customer is 5–25× cheaper than acquiring a new one.
 
-**Senior analysis includes:** Pipeline with class-weighted models, cost-sensitive threshold optimization ($500 acquisition cost vs. $75 retention offer), SHAP-driven intervention recommendations, and A/B testing strategy.
+**Analysis:** Pipeline with class-weighted models, cost-sensitive threshold optimization ($500 acquisition cost vs. $75 retention offer), SHAP-driven intervention recommendations, and A/B testing strategy.
 
 Tech: XGBoost, Random Forest, Gradient Boosting, Logistic Regression, SVM, SMOTE, GridSearchCV, SHAP
 
@@ -181,7 +181,7 @@ Tech: XGBoost, Random Forest, Gradient Boosting, Logistic Regression, SVM, SMOTE
 ### Heart Disease Prediction (Clinical Decision Support)
 **Business problem:** Predict heart disease from patient biometrics for clinical triage. Missing a case (false negative) can be fatal — sensitivity is the priority metric.
 
-**Senior analysis includes:** Pipeline-based modeling, calibration curve analysis (critical for clinical probability estimates), SHAP for clinical feature importance, and risk-stratified care pathway recommendations.
+**Analysis:** Pipeline-based modeling, calibration curve analysis (critical for clinical probability estimates), SHAP for clinical feature importance, and risk-stratified care pathway recommendations.
 
 Tech: Random Forest, Gradient Boosting, SVM, Logistic Regression, GridSearchCV, SHAP, calibration analysis
 
@@ -192,7 +192,7 @@ Tech: Random Forest, Gradient Boosting, SVM, Logistic Regression, GridSearchCV, 
 ### NJ Transit + Amtrak Rail Delay Prediction
 **Business problem:** Predict train delays using supervised, unsupervised, and deep learning on 98K NEC rail trips. Enables proactive passenger notification and resource allocation.
 
-**Senior analysis includes:** **Time series analysis** (daily delay trend, 7-day rolling mean, day-of-week and hour-of-day seasonality, day×hour heatmap), pipeline with SelectKBest, multi-metric stratified CV, SHAP for operational insight, and recommendations for schedule padding, crew allocation, and real-time passenger alerts.
+**Analysis:** **Time series analysis** (daily delay trend, 7-day rolling mean, day-of-week and hour-of-day seasonality, day×hour heatmap), pipeline with SelectKBest, multi-metric stratified CV, SHAP for operational insight, and recommendations for schedule padding, crew allocation, and real-time passenger alerts.
 
 Tech: Time series (pandas, seaborn), Decision Tree, Random Forest, Gradient Boosting, KNN, SVM, KMeans, DBSCAN, t-SNE, TensorFlow, SHAP
 
@@ -203,7 +203,7 @@ Tech: Time series (pandas, seaborn), Decision Tree, Random Forest, Gradient Boos
 ### NYC Bus Clustering (Unsupervised)
 **Business problem:** Segment 6.7M MTA bus location records into operational clusters for route optimization, service planning, and anomaly detection.
 
-**Senior analysis includes:** Systematic k-selection with silhouette analysis (not just elbow method), per-cluster silhouette plots, PCA-space visualization with variance explained, and operational recommendations for segment-specific scheduling.
+**Analysis:** Systematic k-selection with silhouette analysis (not just elbow method), per-cluster silhouette plots, PCA-space visualization with variance explained, and operational recommendations for segment-specific scheduling.
 
 Tech: KMeans, DBSCAN, PCA, t-SNE, silhouette analysis
 
@@ -214,7 +214,7 @@ Tech: KMeans, DBSCAN, PCA, t-SNE, silhouette analysis
 ### Jane Street Market Prediction (Quantitative Finance)
 **Business problem:** Predict profitable trades from anonymized financial features. Precision on trade signals directly impacts P&L.
 
-**Senior analysis includes:** Pipeline (Imputer → Scaler → XGBoost), stratified CV, SHAP for risk management transparency, and recommendations for time-series validation, position sizing, and transaction cost modeling.
+**Analysis:** Pipeline (Imputer → Scaler → XGBoost), stratified CV, SHAP for risk management transparency, and recommendations for time-series validation, position sizing, and transaction cost modeling.
 
 Tech: XGBoost, RandomizedSearchCV, SHAP
 
@@ -222,7 +222,7 @@ Tech: XGBoost, RandomizedSearchCV, SHAP
 
 ---
 
-### RAG + LLM Demo (Streamlit)
+### RAG + LLM (Streamlit)
 Retrieval-augmented generation with FAISS vector search, Sentence Transformers, and local GPT-2. No API keys required.
 
 ```bash
@@ -234,7 +234,7 @@ Tech: Streamlit, FAISS, Sentence Transformers, GPT-2, PyTorch
 ---
 
 ### Modern Classification Workflow (Reference)
-A clean reference notebook demonstrating the full senior workflow end-to-end: `set_seed` → Pipeline → stratified CV → multi-metric evaluation → SHAP.
+The reference notebook. The full workflow end to end: `set_seed` → Pipeline → stratified CV → multi-metric evaluation → SHAP.
 
 [View notebook](Modern_Classification_Workflow_Bankruptcy.ipynb) · [Best Practices Guide](docs/BEST_PRACTICES.md)
 
